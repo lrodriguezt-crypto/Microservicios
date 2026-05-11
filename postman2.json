@@ -1,0 +1,58 @@
+{
+  "info": {
+    "_postman_id": "b9ef709b-934b-45c0-b043-eb5d7008f55b",
+    "name": "PiedraAzul-Async-Audit",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Generar Evento (Agendar Cita en Sync)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"patientId\": 1,\n  \"professionalId\": 2,\n  \"appointmentTime\": \"2026-05-10T10:00:00\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/appointments",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "appointments"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar Auditorías (Async)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8081/api/audits",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "audits"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
